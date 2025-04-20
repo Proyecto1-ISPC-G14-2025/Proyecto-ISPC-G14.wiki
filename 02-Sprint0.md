@@ -1,10 +1,7 @@
 
 ## Resumen de lo realizado en el Sprint 0, segun tabla Kanban
 
-![image]()
-
-[Link Sprint 0]()
-
+:construction: Proyecto en construcción :construction:
 
 # Sprint 0 Archivos trabajados
 1. Readme.md
