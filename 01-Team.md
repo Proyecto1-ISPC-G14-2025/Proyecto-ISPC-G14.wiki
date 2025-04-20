@@ -1,6 +1,6 @@
 # Team Actualizado Grupo 14 Proyecto Integrador ISPC
 ***
-***
+
 ## Nombres Alumnos
 
     "Alumno 1": Nicolas Elias Calmucci,**Scrum Master**
