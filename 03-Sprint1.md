@@ -1,8 +1,6 @@
 ## Resumen de lo realizado en el Sprint 1, segun tabla Kanban
 
-![image]()
-
-[Link Sprint 1]()
+:construction: Proyecto en construcción :construction:
 
 # Sprint 1 Archivos trabajados
 
