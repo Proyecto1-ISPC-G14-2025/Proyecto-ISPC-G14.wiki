@@ -9,7 +9,8 @@ Topic | Description
 [Team](./01-Team)  | Descripción del grupo, repositorios, mail actualizados
 [Sprint 0](./02-Sprint0)| Resumen de lo realizado en el Sprint 0
 [Sprint 1](./03-Sprint1) | Resumen de lo realizado en el Sprint 1
-[Retro](./04-Retro)| Retrospectiva de los Sprint 0 y 1
+[Daily](./04-Retro)| Daily de los Sprint 0 y 1
+[Retro](./05-Retro)| Retrospectiva de los Sprint 0 y 1
 
 </body>
 </html>
