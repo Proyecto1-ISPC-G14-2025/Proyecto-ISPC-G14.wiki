@@ -1,12 +1,11 @@
 # Sprint 0
 
-Fecha Inicio = - Fecha de Fin = 
 
 Daily 1:
 
-Registración de formulario de integrantes del grupo
-Creación del repositorio de trabajo para el proyecto.
-Configuración de las ramas de trabajo de cada integrante
+1.Registración de formulario de integrantes del grupo
+2.Creación del repositorio de trabajo para el proyecto.
+3.Configuración de las ramas de trabajo de cada integrante
 
 Daily 2:
 
