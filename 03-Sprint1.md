@@ -1,4 +1,4 @@
-## Resumen de lo realizado en el Sprint 1, segun tabla Kanban
+## Resumen de lo realizado en el Sprint 1
 
 :construction: Proyecto en construcción :construction:
 
