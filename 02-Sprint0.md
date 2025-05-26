@@ -6,8 +6,7 @@
 # Sprint 0 Archivos trabajados
 1. Readme.md
 2. Formulario de formacion de grupo de trabajo
-3. Documento IEEE830 (a definir segun tematica del proyecto)
-4. Github creacion de repositorio de trabajo.
+3. Github creacion de repositorio de trabajo.
 
 
 
