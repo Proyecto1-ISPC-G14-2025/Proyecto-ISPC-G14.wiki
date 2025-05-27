@@ -1,1 +1,1 @@
-:construction: Proyecto en construcción :construction:
+**Planificación Inicial - Sprint 0**
