@@ -1,16 +1,14 @@
-# Sprint 0
+# Resumen de Daily Stand-up - Sprint 0
 
+**Miembro 1:** Nicolas Elias Calmucci 
 
-Daily 1:
+Qué hizo/planea hacer:
 
-1.Registración de formulario de integrantes del grupo
-2.Creación del repositorio de trabajo para el proyecto.
-3.Configuración de las ramas de trabajo de cada integrante
+Creé el repositorio en GitHub y configuré los permisos para todo el equipo.
 
-Daily 2:
+Hoy planeo terminar de organizar la estructura inicial de carpetas.
 
-:construction: Proyecto en construcción :construction:
+Bloqueos:
 
-
-
+Ningún bloqueo por el momento.
 
