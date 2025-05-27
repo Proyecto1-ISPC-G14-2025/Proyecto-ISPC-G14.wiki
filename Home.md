@@ -1,7 +1,6 @@
 <html>
 <body>
 
-![](wiki-images/medicamentos.jpg)
 # Indice
 
 
