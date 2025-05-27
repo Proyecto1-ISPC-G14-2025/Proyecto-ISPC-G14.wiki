@@ -21,7 +21,7 @@ Las tareas iniciales se distribuyeron de la siguiente manera:
 Estas tareas se asignaron en función de la experiencia previa de cada miembro y la disponibilidad durante los primeros días del Sprint 0.
 
 
-# Sprint 0 Archivos trabajados
+## Sprint 0 Archivos trabajados
 
 1. Formulario de formación de grupo de trabajo
 1. Github creación de repositorio de trabajo.
