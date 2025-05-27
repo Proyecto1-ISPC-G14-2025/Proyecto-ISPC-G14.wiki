@@ -1,6 +1,6 @@
 # Team Actualizado Grupo 14 Proyecto Integrador ISPC
 
-![FarmaStock](https://github.com/Eleven1433/Proyecto-ISPC-G14/tree/develop/wiki-images/medicamentos.jpg)
+![FarmaStock](https://github.com/Eleven1433/Proyecto-ISPC-G14/tree/develop/wiki-images/medicamentos.jpg?raw=true)
 
 
 1. Nicolas Elias Calmucci: Scrum Master, Analista, diseñador y programador
