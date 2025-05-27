@@ -11,3 +11,16 @@ Hoy planeo terminar de organizar la estructura inicial de carpetas.
 Bloqueos:
 
 Ningún bloqueo por el momento.
+
+
+**Miembro 3:** Cesar Ramiro Ruggieri
+
+Qué hizo/planea hacer:
+
+Me asigne las TK del tablero Kanban.
+
+Hoy pienso resolverlas y actualizar el estado de las mismas.
+
+Bloqueos:
+
+No tengo bloqueos.
