@@ -18,6 +18,8 @@ Las tareas iniciales se distribuyeron de la siguiente manera:
 
 1. **Creación de ramas personales:** Cada integrante creó su propia rama para trabajar de forma aislada y evitar conflictos en el código base desde la rama develop donde se registraran los cambios y una vez finalizado el proyecto se realizada el merge con la rama main. 
 
+1. **Creación de Wiki de proyecto:** corresponde al registro de ceremonias que se van a realizar durante el proyecto e información relacionada.
+
 Estas tareas se asignaron en función de la experiencia previa de cada miembro y la disponibilidad durante los primeros días del Sprint 0.
 
 
