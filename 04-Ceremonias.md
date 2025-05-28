@@ -1,6 +1,6 @@
 # Resumen de Daily Stand-up - Sprint 0
 
-**Miembro 1:** Nicolas Elias Calmucci 
+### **Miembro 1:** Nicolas Elias Calmucci 
 
 Qué hizo/planea hacer:
 
@@ -12,16 +12,7 @@ Bloqueos:
 
 Ningún bloqueo por el momento.
 
-
-
-
-
-
-
-
-
-
-**Miembro 3:** Cesar Ramiro Ruggieri
+### **Miembro 3:** Cesar Ramiro Ruggieri
 
 Qué hizo/planea hacer:
 
@@ -32,3 +23,15 @@ Hoy pienso resolverlas y actualizar el estado de las mismas.
 Bloqueos:
 
 No tengo bloqueos.
+
+### **Miembro 4:** Ivan Massimino
+
+Qué hizo/planea hacer:
+
+Me uní al repositorio y subí un archivo txt de comandos de git.
+
+Planeo documentar el proceso de esta actividad en la wiki.
+
+Bloqueos: 
+
+No tengo bloqueos, pero agradecería feedback sobre la documentación.
