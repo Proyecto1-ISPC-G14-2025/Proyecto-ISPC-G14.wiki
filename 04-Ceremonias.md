@@ -13,6 +13,14 @@ Bloqueos:
 Ningún bloqueo por el momento.
 
 
+
+
+
+
+
+
+
+
 **Miembro 3:** Cesar Ramiro Ruggieri
 
 Qué hizo/planea hacer:
