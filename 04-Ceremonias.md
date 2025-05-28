@@ -35,3 +35,18 @@ Planeo documentar el proceso de esta actividad en la wiki.
 Bloqueos: 
 
 No tengo bloqueos, pero agradecería feedback sobre la documentación.
+
+
+**Miembro 2: ** Juan Ignacio Alonso
+
+Qué hizo/planea hacer:
+
+Acepté la invitación al repositorio y configuré mi rama personal.
+
+Planeo comenzar a revisar la primera versión del README.md.
+
+Bloqueos:
+
+No tengo bloqueos, pero necesito que Nicolás termine la estructura de carpetas para agregar
+
+el enlace correcto en el README.
