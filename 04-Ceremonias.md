@@ -13,7 +13,7 @@ Bloqueos:
 Ningún bloqueo por el momento.
 
 
-### **Miembro 2: ** Juan Ignacio Alonso
+### **Miembro 2:** Juan Ignacio Alonso
 
 Qué hizo/planea hacer:
 
