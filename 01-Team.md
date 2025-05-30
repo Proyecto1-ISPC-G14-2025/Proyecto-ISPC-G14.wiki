@@ -5,10 +5,10 @@
 
 
 ## **Integrantes**
-1. Nicolas Elias Calmucci: Scrum Master, Analista, diseñador y programador
-1. Juan Ignacio Alonso: Analista, diseñador y programador
-1. Cesar Ramiro Ruggieri: Analista, diseñador y programador
-1. Ivan Massimino: Analista, diseñador y programador
+1. Nicolas Elias Calmucci: Scrum Master, Desarrollador
+1. Juan Ignacio Alonso: Desarrollador
+1. Cesar Ramiro Ruggieri: Desarrollador
+1. Ivan Massimino: Desarrollador
 
 
 
