@@ -25,7 +25,7 @@ Particpacion en armado de documento y poster para defensa del proyecto.
 
 
 
-### Miembro 3: Cesar Ramiro Ruggieri
+## Miembro 3: Cesar Ramiro Ruggieri
 
 **Qué hizo:**
 
