@@ -2,33 +2,32 @@
 
 ## Miembro 1: Nicolas Elias Calmucci
 
-**Qué hizo/planea hacer:**
+**Qué hizo**
 
 Creé el repositorio en GitHub y configuré los permisos para todo el equipo.
 
-Hoy planeo terminar de organizar la estructura inicial de carpetas.
+Organizacion de carpetas del repositorio.
 
-**Bloqueos:**
+Codificacion de la usuarios_app en python.
 
-Ningún bloqueo por el momento.
+Creacion de pagina de wiki de actividades grupales.
+
+Particpacion en armado de documento y poster para defensa del proyecto.
+
 
 ## Miembro 2: Juan Ignacio Alonso
 
-**Qué hizo/planea hacer:**
+**Qué hizo**
 
 
 
-Bloqueos:
+
 
 
 
 ### Miembro 3: Cesar Ramiro Ruggieri
 
-**Qué hizo/planea hacer:**
+**Qué hizo:**
 
 
 
-
-Bloqueos:
-
-No tengo bloqueos.
