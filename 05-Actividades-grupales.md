@@ -4,9 +4,7 @@
 
 **Qué hizo**
 
-Creé el repositorio en GitHub y configuré los permisos para todo el equipo.
-
-Organizacion de carpetas del repositorio.
+Organizacion de carpetas del repositorio para este proyecto.
 
 Codificacion de la usuarios_app en python.
 
