@@ -23,17 +23,21 @@ Participación en el armado de documento y poster para defensa del proyecto
 
 Revise la primera versión del README.md.
 
-Participacion en wiki
+Participación en wiki
 
 Participación en diagrama de clases.
 
-Participacion en creación de Base de Datos
+Participación en creación de Base de Datos
 
 
 
 ## Miembro 3: Cesar Ramiro Ruggieri
 
 **Qué hizo:**
+
+Participación de diagrama de clases
+
+Participación en creación de la base de datos
 
 Participación en armado de documento y poster para defensa del proyecto.
 
