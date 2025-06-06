@@ -18,9 +18,11 @@ Participación en armado de documento y poster para defensa del proyecto.
 
 **Qué hizo**
 
+Participación en el armado de documento y poster para defensa del proyecto
 
+Revise la primera versión del README.md.
 
-
+Participacion en wiki
 
 
 
