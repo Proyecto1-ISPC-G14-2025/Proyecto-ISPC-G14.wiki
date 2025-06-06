@@ -13,7 +13,7 @@ Creación de pagina de wiki de actividades grupales.
 
 Participación en armado de documento y poster para defensa del proyecto.
 
-
+Participacin diagrama de clase y bases de datos
 
 ## Miembro 2: Juan Ignacio Alonso
 
