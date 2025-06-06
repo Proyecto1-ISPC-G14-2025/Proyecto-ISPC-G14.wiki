@@ -1,17 +1,17 @@
 # Actividades grupales - Grupo 14
-#Introduccion a la programacion y bases de datos
+#Introduccion a la programación y bases de datos
 
 ## Miembro 1: Nicolas Elias Calmucci
 
 **Qué hizo**
 
-Organizacion de carpetas del repositorio para este proyecto.
+Organización de carpetas del repositorio para este proyecto.
 
-Codificacion de la usuarios_app en python.
+Codificación de la usuarios_app en python.
 
-Creacion de pagina de wiki de actividades grupales.
+Creación de pagina de wiki de actividades grupales.
 
-Particpacion en armado de documento y poster para defensa del proyecto.
+Participación en armado de documento y poster para defensa del proyecto.
 
 
 ## Miembro 2: Juan Ignacio Alonso
@@ -27,6 +27,12 @@ Particpacion en armado de documento y poster para defensa del proyecto.
 ## Miembro 3: Cesar Ramiro Ruggieri
 
 **Qué hizo:**
+
+Participación en armado de documento y poster para defensa del proyecto.
+
+Participación en wiki
+
+TK del tablero Kanban.
 
 
 
