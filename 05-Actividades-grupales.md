@@ -14,6 +14,7 @@ Creación de pagina de wiki de actividades grupales.
 Participación en armado de documento y poster para defensa del proyecto.
 
 
+
 ## Miembro 2: Juan Ignacio Alonso
 
 **Qué hizo**
@@ -23,6 +24,10 @@ Participación en el armado de documento y poster para defensa del proyecto
 Revise la primera versión del README.md.
 
 Participacion en wiki
+
+Participación en diagrama de clases.
+
+Participacion en creación de Base de Datos
 
 
 
