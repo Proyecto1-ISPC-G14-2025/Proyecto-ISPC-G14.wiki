@@ -53,3 +53,18 @@ Bloqueos:
 No tengo bloqueos, pero agradecería feedback sobre la documentación.
 
 
+# Sprint Review (Revisión del Sprint)
+
+
+### **Resumen de lo realizado en el sprint:** 
+
+
+### **Link del video de funcionalidad grupal:** 
+
+### **Sprint Retrospective (Retrospectiva del Sprint)**
+
+**Qué funcionó bien en el sprint.**
+**Qué no funcionó tan bien y qué problemas surgieron.**
+
+
+
